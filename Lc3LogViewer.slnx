@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="src/Lc3LogViewer.Core/Lc3LogViewer.Core.csproj" />
+  <Project Path="src/Lc3LogViewer/Lc3LogViewer.csproj" />
+  <Project Path="tests/Lc3LogViewer.Core.Tests/Lc3LogViewer.Core.Tests.csproj" />
+</Solution>
